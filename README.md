@@ -1,6 +1,6 @@
 # CYUSA Aime Parfait – Learning & Documentation Portfolio
 
-🌍 **Live site: https://cyusasolutions.vercel.app**  .
+🌍 **Live site:https://cyusasolutions.vercel.app.
 
 This is my personal learning and documentation portfolio, created as part of my digital skills development journey at the University of Rwanda.
 
