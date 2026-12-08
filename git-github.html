@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git &amp; GitHub Setup — CYUSA Aime Parfait</title>
+  <meta name="description" content="How CYUSA Aime Parfait set up Git, connected a local portfolio to GitHub, and published the static website with GitHub Pages.">
+  <meta property="og:title" content="Git &amp; GitHub Setup — CYUSA Aime Parfait">
+  <meta property="og:description" content="A beginner-friendly record of installing Git, saving versions, pushing code, and publishing with GitHub Pages.">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="navigation container" aria-label="Main navigation"><a class="logo" href="index.html" aria-label="CYUSA home">CYUSA<span aria-hidden="true">.</span></a><input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation menu" aria-controls="navigation-links"><label class="menu-button" for="menu-toggle"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></label><div class="nav-links" id="navigation-links"><a href="index.html#work">Work</a><a href="about.html">About</a><a href="git-github.html" aria-current="page">Git &amp; GitHub</a><a href="code-editor.html">Editor</a><a href="website.html">Website</a><a href="public-speaking.html">Speaking</a><a href="index.html#contact">Contact <span aria-hidden="true">↗</span></a></div></nav></header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title"><div class="container page-hero-layout"><div><p class="page-kicker">02 / VERSION CONTROL</p><h1 id="page-title">From local files<br>to GitHub<span class="accent">.</span></h1></div><p class="page-intro">I used Git to track each version of the portfolio and GitHub to store the project online and publish it as a website.</p></div></section>
+
+    <section class="page-section" aria-labelledby="basics-title">
+      <div class="container content-layout"><aside class="section-marker">01 / THE BASICS</aside><div class="prose"><h2 id="basics-title">Two tools, two different jobs<span class="accent">.</span></h2><p><strong>Git</strong> runs on my computer. It records changes, lets me return to earlier versions, and gives every saved version a useful message.</p><p><strong>GitHub</strong> stores the Git repository online. It provides a backup, a place to share the source files, and GitHub Pages for hosting this static portfolio.</p><p>I used the command line for Git and the GitHub website for the remote repository and publishing settings.</p></div></div>
+    </section>
+
+    <section class="page-section page-section-alt" aria-labelledby="setup-title">
+      <div class="container"><div class="section-heading"><h2 id="setup-title">My setup and first upload<span class="accent">.</span></h2><span class="section-number" aria-hidden="true">LOCAL → REMOTE</span></div>
+        <ol class="steps-list">
+          <li><span class="step-number">01</span><div class="step-content"><h3>Install and check Git</h3><p>I downloaded Git from <a class="text-link" href="https://git-scm.com/downloads">git-scm.com</a>, completed the installer, and opened a terminal to confirm that it was available.</p><pre><code>git --version</code></pre></div></li>
+          <li><span class="step-number">02</span><div class="step-content"><h3>Add my identity</h3><p>I set the name and email that Git attaches to each commit. The global option applies these values to my other projects too.</p><pre><code>git config --global user.name "CYUSA Aime Parfait"
+git config --global user.email "aimeparfaitcyusa@gmail.com"</code></pre></div></li>
+          <li><span class="step-number">03</span><div class="step-content"><h3>Start tracking the portfolio</h3><p>In the project folder, I initialized a repository and checked which files Git could see.</p><pre><code>git init
+git status</code></pre></div></li>
+          <li><span class="step-number">04</span><div class="step-content"><h3>Save the first version</h3><p>I staged the portfolio files and created a commit with a message describing the change.</p><pre><code>git add .
+git commit -m "Create the first portfolio pages"</code></pre></div></li>
+          <li><span class="step-number">05</span><div class="step-content"><h3>Create and connect a GitHub repository</h3><p>I signed in to <a class="text-link" href="https://github.com/">GitHub</a>, created a new empty repository, and copied its HTTPS address. Replace the example address with your own repository URL.</p><pre><code>git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git branch -M main
+git push -u origin main</code></pre></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="page-section" aria-labelledby="publish-title"><div class="container content-layout"><aside class="section-marker">02 / PUBLISH &amp; UPDATE</aside><div class="prose"><h2 id="publish-title">Publish, then keep improving<span class="accent">.</span></h2><p>To publish with GitHub Pages, I opened the repository’s <strong>Settings → Pages</strong>, selected <strong>Deploy from a branch</strong>, chose <strong>main</strong> and <strong>/ (root)</strong>, and saved. GitHub then provided the public website address.</p><p>For later changes, I edit the files, review the result in a browser, and repeat this short workflow:</p><pre><code>git status
+git add .
+git commit -m "Describe the update"
+git push</code></pre><p>Clear commit messages make the project’s history easier to understand.</p></div></div></section>
+
+    <nav class="page-pagination container" aria-label="Continue reading"><span>Next page</span><a href="code-editor.html">How I set up my code editor <span aria-hidden="true">↗</span></a></nav>
+  </main>
+  <footer class="site-footer"><div class="container footer-content"><p>© 2026 CYUSA Aime Parfait, Kigali, Rwanda</p><a href="#main">Back to top <span aria-hidden="true">↑</span></a></div></footer>
+</body>
+</html>

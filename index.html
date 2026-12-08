@@ -1,31 +1,139 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CyusaSolutions | Home</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f6f8;
-            color: #222;
-            text-align: center;
-            padding: 80px 20px;
-        }
-
-        h1 {
-            color: #2563eb;
-        }
-
-        p {
-            font-size: 18px;
-        }
-    </style>
+  <!-- Document metadata and the single Google Fonts link. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CYUSA Aime Parfait — Designer &amp; Media Creator</title>
+  <meta name="description" content="Selected graphic design, illustration, brand identity, video and live streaming work by CYUSA Aime Parfait, a designer and media creator in Kigali, Rwanda.">
+  <meta property="og:title" content="CYUSA Aime Parfait — Designer &amp; Media Creator">
+  <meta property="og:description" content="Visuals, stories, and live experiences. Explore the portfolio of Kigali-based designer and media creator CYUSA Aime Parfait.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Welcome to CyusaSolutions</h1>
-    <p>My journey into web development starts here.</p>
-    <p>Learning HTML, CSS and GitHub.</p>
+  <!-- Accessibility: this link becomes visible when focused with the keyboard. -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation: the checkbox opens the mobile menu without JavaScript. -->
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="CYUSA home">CYUSA<span aria-hidden="true">.</span></a>
+      <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation menu" aria-controls="navigation-links">
+      <label class="menu-button" for="menu-toggle"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></label>
+      <div class="nav-links" id="navigation-links">
+        <a href="#work">Work</a>
+        <a href="about.html">About</a>
+        <a href="git-github.html">Git &amp; GitHub</a>
+        <a href="code-editor.html">Editor</a>
+        <a href="website.html">Website</a>
+        <a href="public-speaking.html">Speaking</a>
+        <a href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero: architectural grid, with one fade-and-rise entrance animation. -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-content">
+        <p class="location"><span aria-hidden="true"></span>Kigali, Rwanda</p>
+        <h1 id="hero-title">Hi, I'm CYUSA<span class="accent">.</span></h1>
+        <p class="hero-description">Designer &amp; media creator turning ideas into<br class="desktop-break"> visuals, stories, and live experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">View my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#contact">Contact me <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="container hero-footnote"><span>DESIGN. STORY. EXPERIENCE.</span><a href="#work" aria-label="Scroll to selected work">Scroll to explore <span aria-hidden="true">↓</span></a></div>
+    </section>
+
+    <!-- Selected work: six gradient placeholders, not external images. -->
+    <section class="work section-space" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-heading"><h2 id="work-title">Selected work<span class="accent">.</span></h2><span class="section-number" aria-hidden="true">01 / WORK</span></div>
+        <div class="work-grid">
+          <article class="project">
+            <!-- Replace this entire project-image div with: <img class="project-image" src="images/ikaze.jpg" alt="Ikaze Kigali tourism campaign design"> -->
+            <div class="project-image art-ikaze" role="img" aria-label="Green gradient placeholder for the Ikaze Kigali tourism campaign"><span class="art-kicker" aria-hidden="true">A CITY TO DISCOVER</span><span class="art-word" aria-hidden="true">ikaze<span class="art-period">.</span></span><span class="art-bottom" aria-hidden="true">KIGALI, RWANDA &nbsp; ↗</span></div>
+            <h3>Ikaze: Kigali Tourism Campaign</h3><p class="project-category">Campaign design</p>
+          </article>
+          <article class="project">
+            <!-- Replace this entire project-image div with: <img class="project-image" src="images/waste-management.jpg" alt="Waste management illustration flip chart"> -->
+            <div class="project-image art-waste" role="img" aria-label="Warm yellow gradient placeholder for the waste management illustration flip chart"><span class="art-kicker" aria-hidden="true">SMALL ACTIONS. BIG CHANGE.</span><span class="art-stacked" aria-hidden="true">A cleaner<br>tomorrow.</span><span class="art-bottom" aria-hidden="true">ILLUSTRATED FOR IMPACT &nbsp; ↗</span></div>
+            <h3>Waste Management Illustration Flip Chart</h3><p class="project-category">Illustration</p>
+          </article>
+          <article class="project">
+            <!-- Replace this entire project-image div with: <img class="project-image" src="images/harmony.jpg" alt="Harmony book launch print and video assets"> -->
+            <div class="project-image art-harmony" role="img" aria-label="Rose gradient placeholder for Harmony book launch assets"><span class="art-kicker" aria-hidden="true">A STORY WORTH SHARING</span><span class="art-serif" aria-hidden="true">Harmony</span><span class="art-bottom" aria-hidden="true">THE BOOK LAUNCH &nbsp; ↗</span></div>
+            <h3>Harmony: Book Launch Assets</h3><p class="project-category">Print &amp; video</p>
+          </article>
+          <article class="project">
+            <!-- Replace this entire project-image div with: <img class="project-image" src="images/brand-identity.jpg" alt="A selection of brand identity systems"> -->
+            <div class="project-image art-brand" role="img" aria-label="Blue gradient placeholder for brand identity systems"><span class="art-kicker" aria-hidden="true">BUILT TO BE RECOGNIZED</span><span class="art-monogram" aria-hidden="true">Aa<span>↗</span></span><span class="art-bottom" aria-hidden="true">IDENTITY / TYPE / COLOUR</span></div>
+            <h3>Brand Identity Systems</h3><p class="project-category">Branding</p>
+          </article>
+          <article class="project">
+            <!-- Replace this entire project-image div with: <img class="project-image" src="images/travel-reels.jpg" alt="Travel reel storyboard frames"> -->
+            <div class="project-image art-travel" role="img" aria-label="Terracotta gradient placeholder for travel reel storyboards"><span class="art-kicker" aria-hidden="true">STORIES IN MOTION</span><span class="art-stacked" aria-hidden="true">Go somewhere.<br>Feel something.</span><span class="art-bottom" aria-hidden="true">FRAME BY FRAME &nbsp; ↗</span></div>
+            <h3>Travel Reel Storyboards</h3><p class="project-category">Video</p>
+          </article>
+          <article class="project">
+            <!-- Replace this entire project-image div with: <img class="project-image" src="images/padel-ux.jpg" alt="Padel court booking user experience case study"> -->
+            <div class="project-image art-padel" role="img" aria-label="Lime gradient placeholder for the padel court booking UX case study"><span class="art-kicker" aria-hidden="true">LESS FRICTION. MORE PLAY.</span><span class="art-word" aria-hidden="true">play<span class="art-period">.</span></span><span class="art-bottom" aria-hidden="true">BOOK A COURT. FIND YOUR GAME. &nbsp; ↗</span></div>
+            <h3>Padel Court Booking UX Case Study</h3><p class="project-category">UX design</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About: portrait placeholder, biography, and skill pills. -->
+    <section class="about section-space" id="about" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <!-- Replace this entire portrait div with: <img class="portrait" src="images/your-file.jpg" alt="Portrait of CYUSA Aime Parfait in Kigali"> -->
+        <div class="portrait" role="img" aria-label="Orange gradient portrait placeholder for CYUSA Aime Parfait"><span class="portrait-caption" aria-hidden="true">A DIFFERENT PERSPECTIVE.</span><span class="portrait-initials" aria-hidden="true">C<span>↗</span></span><span class="portrait-name" aria-hidden="true">CYUSA AIME PARFAIT<br>KIGALI, RWANDA</span></div>
+        <div class="about-content">
+          <p class="eyebrow">02 / ABOUT</p>
+          <h2 id="about-title">A creative mind.<br>Many dimensions<span class="accent">.</span></h2>
+          <p>I'm CYUSA Aime Parfait, a designer and media creator based in Kigali, Rwanda. I bring ideas to life through graphic design, illustration, brand identities, and moving images.</p>
+          <p>My background in architectural studies shapes how I see space, structure, and detail. From a brand's first impression to live streaming for global conferences, I connect thoughtful design with stories that matter.</p>
+          <ul class="skill-list" aria-label="Creative skills">
+            <li>Graphic Design</li><li>Illustration</li><li>Brand Identity</li><li>Video &amp; Reels</li><li>Live Streaming</li><li>Architectural Visualization</li><li>UX Basics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services: four simple offerings with an orange top border. -->
+    <section class="services section-space" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading"><h2 id="services-title">What I do<span class="accent">.</span></h2><span class="section-number" aria-hidden="true">03 / SERVICES</span></div>
+        <div class="services-grid">
+          <article class="service"><span class="service-number" aria-hidden="true">01</span><h3>Brand Identity</h3><p>Distinctive logos and visual systems that give your brand a clear, consistent voice.</p></article>
+          <article class="service"><span class="service-number" aria-hidden="true">02</span><h3>Social Media &amp; Reels</h3><p>Thoughtful social content and short-form videos that turn your story into something worth watching.</p></article>
+          <article class="service"><span class="service-number" aria-hidden="true">03</span><h3>Live Streaming</h3><p>Seamless live coverage connecting global conference speakers with audiences everywhere.</p></article>
+          <article class="service"><span class="service-number" aria-hidden="true">04</span><h3>Visual Design</h3><p>Expressive illustrations, print materials, and digital visuals built around your idea.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact: replace each social href="#" with your profile's full URL. -->
+    <section class="contact section-space" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="eyebrow">04 / HAVE SOMETHING IN MIND?</p>
+        <h2 id="contact-title">Let's work<br>together<span class="accent">.</span><span class="contact-arrow" aria-hidden="true">↗</span></h2>
+        <div class="contact-details">
+          <a class="email-link contact-link" href="mailto:aimeparfaitcyusa@gmail.com"><span class="contact-icon" aria-hidden="true">&#9993;</span><span class="contact-link-text">aimeparfaitcyusa@gmail.com</span></a>
+          <a class="phone-link contact-link" href="tel:0795486463" aria-label="Call 0795486463"><span class="contact-icon" aria-hidden="true">&#9742;</span><span class="contact-link-text">0795486463</span></a>
+        </div>
+        <nav class="social-links" aria-label="Social profiles"><a href="#">Instagram <span aria-hidden="true">↗</span></a><a href="#">LinkedIn <span aria-hidden="true">↗</span></a><a href="#">Behance <span aria-hidden="true">↗</span></a></nav>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: update the year here when needed. -->
+  <footer class="site-footer"><div class="container footer-content"><p>© 2026 CYUSA Aime Parfait, Kigali, Rwanda</p><a href="#home">Back to top <span aria-hidden="true">↑</span></a></div></footer>
 </body>
 </html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Editor Setup — CYUSA Aime Parfait</title>
+  <meta name="description" content="How CYUSA Aime Parfait set up Visual Studio Code to write, organize, preview, and maintain a plain HTML and CSS portfolio.">
+  <meta property="og:title" content="Code Editor Setup — CYUSA Aime Parfait">
+  <meta property="og:description" content="A simple Visual Studio Code setup for editing a static HTML and CSS website.">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="navigation container" aria-label="Main navigation"><a class="logo" href="index.html" aria-label="CYUSA home">CYUSA<span aria-hidden="true">.</span></a><input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation menu" aria-controls="navigation-links"><label class="menu-button" for="menu-toggle"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></label><div class="nav-links" id="navigation-links"><a href="index.html#work">Work</a><a href="about.html">About</a><a href="git-github.html">Git &amp; GitHub</a><a href="code-editor.html" aria-current="page">Editor</a><a href="website.html">Website</a><a href="public-speaking.html">Speaking</a><a href="index.html#contact">Contact <span aria-hidden="true">↗</span></a></div></nav></header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title"><div class="container page-hero-layout"><div><p class="page-kicker">03 / CODE EDITOR</p><h1 id="page-title">A simple space<br>to build<span class="accent">.</span></h1></div><p class="page-intro">I set up Visual Studio Code as a focused workspace for writing HTML and CSS, previewing changes, and keeping the project organized.</p></div></section>
+
+    <section class="page-section" aria-labelledby="why-title"><div class="container content-layout"><aside class="section-marker">01 / WHY VS CODE</aside><div class="prose"><h2 id="why-title">Useful features without a complicated setup<span class="accent">.</span></h2><p>Visual Studio Code is free, works on the major desktop operating systems, and understands HTML and CSS without requiring a framework or build process.</p><p>Its file explorer, syntax highlighting, search, and integrated terminal keep the main tasks in one window. I can edit a page, adjust its styles, and use Git without switching between several applications.</p></div></div></section>
+
+    <section class="page-section page-section-alt" aria-labelledby="setup-title"><div class="container"><div class="section-heading"><h2 id="setup-title">My editor setup<span class="accent">.</span></h2><span class="section-number" aria-hidden="true">INSTALL / OPEN / PREVIEW</span></div>
+      <ol class="steps-list">
+        <li><span class="step-number">01</span><div class="step-content"><h3>Install Visual Studio Code</h3><p>I downloaded the stable version from <a class="text-link" href="https://code.visualstudio.com/download">code.visualstudio.com</a> and followed the installation options for my operating system.</p></div></li>
+        <li><span class="step-number">02</span><div class="step-content"><h3>Open the whole project folder</h3><p>Instead of opening one file at a time, I used <strong>File → Open Folder</strong> and selected the portfolio folder. This keeps the HTML pages, stylesheet, images, and README visible in the Explorer.</p></div></li>
+        <li><span class="step-number">03</span><div class="step-content"><h3>Make editing comfortable</h3><p>I enabled Auto Save from the File menu and turned on Word Wrap with <strong>Alt + Z</strong> (or <strong>Option + Z</strong> on macOS) so long lines remain readable.</p></div></li>
+        <li><span class="step-number">04</span><div class="step-content"><h3>Add a local preview</h3><p>I installed the <strong>Live Server</strong> extension, right-clicked <code>index.html</code>, and selected <strong>Open with Live Server</strong>. The browser refreshes when I save a change. Opening <code>index.html</code> directly also works because the site uses relative paths.</p></div></li>
+        <li><span class="step-number">05</span><div class="step-content"><h3>Use the integrated terminal for Git</h3><p>I opened <strong>Terminal → New Terminal</strong> in the project folder. From there, I can check the repository, commit changes, and push updates without leaving the editor.</p></div></li>
+      </ol>
+    </div></section>
+
+    <section class="page-section" aria-labelledby="workflow-title"><div class="container content-layout"><aside class="section-marker">02 / DAILY WORKFLOW</aside><div class="prose"><h2 id="workflow-title">Edit, preview, check, save<span class="accent">.</span></h2><p>I keep the editor and browser side by side. After each small change, I save the file and check the page at both narrow and wide browser sizes.</p><ul class="check-list"><li>Edit content in the relevant HTML file.</li><li>Adjust shared appearance in <code>style.css</code>.</li><li>Check links, spacing, readability, and keyboard focus.</li><li>Commit the finished change with a clear Git message.</li></ul><p>This routine keeps the workflow understandable and makes mistakes easier to trace.</p></div></div></section>
+
+    <nav class="page-pagination container" aria-label="Continue reading"><span>Next page</span><a href="website.html">How I built this website <span aria-hidden="true">↗</span></a></nav>
+  </main>
+  <footer class="site-footer"><div class="container footer-content"><p>© 2026 CYUSA Aime Parfait, Kigali, Rwanda</p><a href="#main">Back to top <span aria-hidden="true">↑</span></a></div></footer>
+</body>
+</html>

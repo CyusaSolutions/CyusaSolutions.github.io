@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How I Built This Website — CYUSA Aime Parfait</title>
+  <meta name="description" content="The planning, semantic HTML, responsive CSS, accessibility checks, and GitHub Pages process behind CYUSA Aime Parfait’s portfolio.">
+  <meta property="og:title" content="How I Built This Website — CYUSA Aime Parfait">
+  <meta property="og:description" content="A behind-the-scenes look at building a fast, responsive portfolio with only plain HTML and CSS.">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="navigation container" aria-label="Main navigation"><a class="logo" href="index.html" aria-label="CYUSA home">CYUSA<span aria-hidden="true">.</span></a><input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation menu" aria-controls="navigation-links"><label class="menu-button" for="menu-toggle"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></label><div class="nav-links" id="navigation-links"><a href="index.html#work">Work</a><a href="about.html">About</a><a href="git-github.html">Git &amp; GitHub</a><a href="code-editor.html">Editor</a><a href="website.html" aria-current="page">Website</a><a href="public-speaking.html">Speaking</a><a href="index.html#contact">Contact <span aria-hidden="true">↗</span></a></div></nav></header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title"><div class="container page-hero-layout"><div><p class="page-kicker">04 / WEBSITE BUILD</p><h1 id="page-title">Built with HTML<br>and CSS<span class="accent">.</span></h1></div><p class="page-intro">I built this portfolio as a collection of static pages. No JavaScript, framework, package installation, or build step is required.</p></div></section>
+
+    <section class="page-section" aria-labelledby="structure-title"><div class="container content-layout"><aside class="section-marker">01 / STRUCTURE</aside><div class="prose"><h2 id="structure-title">A home for the work, a page for each story<span class="accent">.</span></h2><p>The homepage introduces my selected work, services, and contact details. Five supporting pages cover my background, tools, process, and public speaking.</p><pre class="file-tree"><code>index.html
+about.html
+git-github.html
+code-editor.html
+website.html
+public-speaking.html
+style.css
+images/
+README.md</code></pre><p>All pages share one stylesheet and use relative links, so the site works locally and at a GitHub Pages repository address.</p></div></div></section>
+
+    <section class="page-section page-section-alt" aria-labelledby="process-title"><div class="container"><div class="section-heading"><h2 id="process-title">From plan to published site<span class="accent">.</span></h2><span class="section-number" aria-hidden="true">SIX STEPS</span></div>
+      <ol class="steps-list">
+        <li><span class="step-number">01</span><div class="step-content"><h3>Plan the content</h3><p>I outlined the homepage sections and the five supporting pages before writing code. This made the navigation and reading order easier to organize.</p></div></li>
+        <li><span class="step-number">02</span><div class="step-content"><h3>Write semantic HTML</h3><p>I used landmarks such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, and <code>&lt;footer&gt;</code>. Headings follow a logical order, links have meaningful labels, and image placeholders include accessible descriptions.</p></div></li>
+        <li><span class="step-number">03</span><div class="step-content"><h3>Create a shared visual system</h3><p>At the top of <code>style.css</code>, custom properties define the warm off-white background, dark ink, orange accent, spacing context, and Syne and Inter typefaces. Reusing these values keeps every page consistent.</p></div></li>
+        <li><span class="step-number">04</span><div class="step-content"><h3>Build mobile-first layouts</h3><p>The base styles start with one column. Media queries add project grids, side-by-side content, and an expanded navigation as more screen space becomes available.</p></div></li>
+        <li><span class="step-number">05</span><div class="step-content"><h3>Add interaction with CSS only</h3><p>A native checkbox controls the small-screen menu. Hover transitions and one restrained entrance animation add movement, while the reduced-motion setting removes animation for people who prefer less motion.</p></div></li>
+        <li><span class="step-number">06</span><div class="step-content"><h3>Test and publish</h3><p>I checked the pages at different widths, followed every navigation link, used the keyboard to reach controls, and confirmed that the files open locally. GitHub Pages publishes the finished static folder directly.</p></div></li>
+      </ol>
+    </div></section>
+
+    <section class="page-section" aria-labelledby="accessibility-title"><div class="container content-layout"><aside class="section-marker">02 / ACCESSIBILITY</aside><div class="prose"><h2 id="accessibility-title">Designed to be used, not only viewed<span class="accent">.</span></h2><p>A skip link moves keyboard users directly to the main content. The orange focus outline shows where they are, and the text colors maintain strong contrast against their backgrounds.</p><p>Descriptive labels explain visual placeholders, and every placeholder has an HTML comment showing exactly how to replace it with a real image.</p><a class="button button-dark" href="index.html">Return to the portfolio <span aria-hidden="true">↗</span></a></div></div></section>
+
+    <nav class="page-pagination container" aria-label="Continue reading"><span>Next page</span><a href="public-speaking.html">My Public Speaking log <span aria-hidden="true">↗</span></a></nav>
+  </main>
+  <footer class="site-footer"><div class="container footer-content"><p>© 2026 CYUSA Aime Parfait, Kigali, Rwanda</p><a href="#main">Back to top <span aria-hidden="true">↑</span></a></div></footer>
+</body>
+</html>
