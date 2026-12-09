@@ -1,6 +1,6 @@
 # Cyusa Aime Parfait – Documentation Portfolio
 
-🌍 **Live Website:** [https://cyusasolutions.vercel.app](https://cyusasolutions.vercel.app)
+🌍 **Live Website:** [https://cyusasolutions.github.io](https://cyusasolutions.github.io)
 
 📁 **GitHub Repository:** [CyusaSolutions/CyusaSolutions.github.io](https://github.com/CyusaSolutions/CyusaSolutions.github.io)
 
