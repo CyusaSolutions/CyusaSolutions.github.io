@@ -20,7 +20,7 @@
       <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation menu" aria-controls="navigation-links">
       <label class="menu-button" for="menu-toggle"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></label>
       <div class="nav-links" id="navigation-links">
-        <a href="index.html#work">Work</a><a href="about.html" aria-current="page">About</a><a href="git-github.html">Git &amp; GitHub</a><a href="code-editor.html">Editor</a><a href="website.html">Website</a><a href="public-speaking.html">Speaking</a><a href="index.html#contact">Contact <span aria-hidden="true">↗</span></a>
+        <a href="index.html">Home</a><a href="about.html" aria-current="page">About</a><a href="git-github.html">Git &amp; GitHub</a><a href="code-editor.html">Editor</a><a href="website.html">Website</a><a href="public-speaking.html">Speaking</a><a href="index.html#contact">Contact <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
   </header>
@@ -35,8 +35,11 @@
 
     <section class="page-section" aria-labelledby="introduction-title">
       <div class="container about-profile">
-        <!-- Replace this entire portrait div with: <img class="portrait" src="images/your-file.jpg" alt="Portrait of CYUSA Aime Parfait in Kigali"> -->
-        <div class="portrait" role="img" aria-label="Orange gradient portrait placeholder for CYUSA Aime Parfait"><span class="portrait-caption" aria-hidden="true">A DIFFERENT PERSPECTIVE.</span><span class="portrait-initials" aria-hidden="true">C<span>↗</span></span><span class="portrait-name" aria-hidden="true">CYUSA AIME PARFAIT<br>KIGALI, RWANDA</span></div>
+        <figure class="profile-frame about-photo">
+          <!-- To use a different photo, save it in images/ and point src at that file. -->
+          <img class="profile-photo" src="images/cyusa-profile.jpeg" width="738" height="922" alt="Portrait of CYUSA Aime Parfait" fetchpriority="high">
+          <figcaption><span>CYUSA AIME PARFAIT</span><span>A DIFFERENT PERSPECTIVE</span></figcaption>
+        </figure>
         <div class="prose">
           <p class="eyebrow">INTRODUCTION</p>
           <h2 id="introduction-title">Curiosity behind every creation<span class="accent">.</span></h2>

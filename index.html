@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CYUSA Aime Parfait — Designer &amp; Media Creator</title>
-  <meta name="description" content="Selected graphic design, illustration, brand identity, video and live streaming work by CYUSA Aime Parfait, a designer and media creator in Kigali, Rwanda.">
+  <meta name="description" content="The personal introduction, creative background, and learning journey of CYUSA Aime Parfait, a designer and media creator in Kigali, Rwanda.">
   <meta property="og:title" content="CYUSA Aime Parfait — Designer &amp; Media Creator">
   <meta property="og:description" content="Visuals, stories, and live experiences. Explore the portfolio of Kigali-based designer and media creator CYUSA Aime Parfait.">
   <meta property="og:type" content="website">
@@ -24,7 +24,7 @@
       <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation menu" aria-controls="navigation-links">
       <label class="menu-button" for="menu-toggle"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></label>
       <div class="nav-links" id="navigation-links">
-        <a href="#work">Work</a>
+        <a href="#home" aria-current="page">Home</a>
         <a href="about.html">About</a>
         <a href="git-github.html">Git &amp; GitHub</a>
         <a href="code-editor.html">Editor</a>
@@ -36,69 +36,61 @@
   </header>
 
   <main id="main">
-    <!-- Hero: architectural grid, with one fade-and-rise entrance animation. -->
+    <!-- Hero: architectural grid, a fade-and-rise entrance, and a finite turning accent. -->
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <div class="container hero-content">
+      <div class="container hero-content hero-layout">
+        <div class="hero-copy">
         <p class="location"><span aria-hidden="true"></span>Kigali, Rwanda</p>
-        <h1 id="hero-title">Hi, I'm CYUSA<span class="accent">.</span></h1>
+        <h1 id="hero-title">Hi, I'm<br>CYUSA<span class="accent">.</span></h1>
         <p class="hero-description">Designer &amp; media creator turning ideas into<br class="desktop-break"> visuals, stories, and live experiences.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#work">View my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="#journey">Explore my journey <span aria-hidden="true">↗</span></a>
           <a class="button button-outline" href="#contact">Contact me <span aria-hidden="true">↗</span></a>
         </div>
+        </div>
+        <div class="profile-composition">
+          <span class="profile-cross" aria-hidden="true">✳</span>
+          <figure class="profile-frame">
+            <!-- To use a different photo, save it in images/ and point src at that file. -->
+            <img class="profile-photo" src="images/cyusa-profile.jpeg" width="738" height="922" alt="Portrait of CYUSA Aime Parfait" fetchpriority="high">
+            <figcaption><span>CYUSA AIME PARFAIT</span><span>KIGALI · RWANDA</span></figcaption>
+          </figure>
+          <details class="profile-note"><summary>A little about me <span aria-hidden="true">+</span></summary><p>Designer. Media creator. Curious learner. My background in architecture helps me see every idea from a different angle.</p></details>
+        </div>
       </div>
-      <div class="container hero-footnote"><span>DESIGN. STORY. EXPERIENCE.</span><a href="#work" aria-label="Scroll to selected work">Scroll to explore <span aria-hidden="true">↓</span></a></div>
+      <div class="container hero-footnote"><span>DESIGN. STORY. EXPERIENCE.</span><a href="#journey" aria-label="Scroll to my learning journey">Scroll to explore <span aria-hidden="true">↓</span></a></div>
     </section>
 
-    <!-- Selected work: six gradient placeholders, not external images. -->
-    <section class="work section-space" id="work" aria-labelledby="work-title">
+    <!-- Native details controls keep this learning map interactive without scripts. -->
+    <section class="journey section-space" id="journey" aria-labelledby="journey-title">
       <div class="container">
-        <div class="section-heading"><h2 id="work-title">Selected work<span class="accent">.</span></h2><span class="section-number" aria-hidden="true">01 / WORK</span></div>
-        <div class="work-grid">
-          <article class="project">
-            <!-- Replace this entire project-image div with: <img class="project-image" src="images/ikaze.jpg" alt="Ikaze Kigali tourism campaign design"> -->
-            <div class="project-image art-ikaze" role="img" aria-label="Green gradient placeholder for the Ikaze Kigali tourism campaign"><span class="art-kicker" aria-hidden="true">A CITY TO DISCOVER</span><span class="art-word" aria-hidden="true">ikaze<span class="art-period">.</span></span><span class="art-bottom" aria-hidden="true">KIGALI, RWANDA &nbsp; ↗</span></div>
-            <h3>Ikaze: Kigali Tourism Campaign</h3><p class="project-category">Campaign design</p>
-          </article>
-          <article class="project">
-            <!-- Replace this entire project-image div with: <img class="project-image" src="images/waste-management.jpg" alt="Waste management illustration flip chart"> -->
-            <div class="project-image art-waste" role="img" aria-label="Warm yellow gradient placeholder for the waste management illustration flip chart"><span class="art-kicker" aria-hidden="true">SMALL ACTIONS. BIG CHANGE.</span><span class="art-stacked" aria-hidden="true">A cleaner<br>tomorrow.</span><span class="art-bottom" aria-hidden="true">ILLUSTRATED FOR IMPACT &nbsp; ↗</span></div>
-            <h3>Waste Management Illustration Flip Chart</h3><p class="project-category">Illustration</p>
-          </article>
-          <article class="project">
-            <!-- Replace this entire project-image div with: <img class="project-image" src="images/harmony.jpg" alt="Harmony book launch print and video assets"> -->
-            <div class="project-image art-harmony" role="img" aria-label="Rose gradient placeholder for Harmony book launch assets"><span class="art-kicker" aria-hidden="true">A STORY WORTH SHARING</span><span class="art-serif" aria-hidden="true">Harmony</span><span class="art-bottom" aria-hidden="true">THE BOOK LAUNCH &nbsp; ↗</span></div>
-            <h3>Harmony: Book Launch Assets</h3><p class="project-category">Print &amp; video</p>
-          </article>
-          <article class="project">
-            <!-- Replace this entire project-image div with: <img class="project-image" src="images/brand-identity.jpg" alt="A selection of brand identity systems"> -->
-            <div class="project-image art-brand" role="img" aria-label="Blue gradient placeholder for brand identity systems"><span class="art-kicker" aria-hidden="true">BUILT TO BE RECOGNIZED</span><span class="art-monogram" aria-hidden="true">Aa<span>↗</span></span><span class="art-bottom" aria-hidden="true">IDENTITY / TYPE / COLOUR</span></div>
-            <h3>Brand Identity Systems</h3><p class="project-category">Branding</p>
-          </article>
-          <article class="project">
-            <!-- Replace this entire project-image div with: <img class="project-image" src="images/travel-reels.jpg" alt="Travel reel storyboard frames"> -->
-            <div class="project-image art-travel" role="img" aria-label="Terracotta gradient placeholder for travel reel storyboards"><span class="art-kicker" aria-hidden="true">STORIES IN MOTION</span><span class="art-stacked" aria-hidden="true">Go somewhere.<br>Feel something.</span><span class="art-bottom" aria-hidden="true">FRAME BY FRAME &nbsp; ↗</span></div>
-            <h3>Travel Reel Storyboards</h3><p class="project-category">Video</p>
-          </article>
-          <article class="project">
-            <!-- Replace this entire project-image div with: <img class="project-image" src="images/padel-ux.jpg" alt="Padel court booking user experience case study"> -->
-            <div class="project-image art-padel" role="img" aria-label="Lime gradient placeholder for the padel court booking UX case study"><span class="art-kicker" aria-hidden="true">LESS FRICTION. MORE PLAY.</span><span class="art-word" aria-hidden="true">play<span class="art-period">.</span></span><span class="art-bottom" aria-hidden="true">BOOK A COURT. FIND YOUR GAME. &nbsp; ↗</span></div>
-            <h3>Padel Court Booking UX Case Study</h3><p class="project-category">UX design</p>
-          </article>
+        <div class="section-heading"><div><p class="eyebrow">01 / ALWAYS EXPLORING</p><h2 id="journey-title">The person. The process.<br>The progress<span class="accent">.</span></h2></div><p class="section-number">OPEN A CHAPTER TO EXPLORE ↘</p></div>
+        <div class="chapter-list">
+          <details class="chapter" name="journey" open><summary><span class="chapter-number">01</span><span class="chapter-title">Behind the name</span><span class="chapter-tag">ABOUT ME</span><span class="chapter-plus" aria-hidden="true">+</span></summary><div class="chapter-content"><p>A creative mind shaped by Kigali, architectural studies, and a love of visual storytelling.</p><a class="chapter-link" href="about.html">Meet CYUSA <span aria-hidden="true">↗</span></a></div></details>
+          <details class="chapter" name="journey"><summary><span class="chapter-number">02</span><span class="chapter-title">Every change tells a story</span><span class="chapter-tag">GIT &amp; GITHUB</span><span class="chapter-plus" aria-hidden="true">+</span></summary><div class="chapter-content"><p>My guide to tracking changes, saving versions, and sharing this website with GitHub.</p><a class="chapter-link" href="git-github.html">Explore my Git setup <span aria-hidden="true">↗</span></a></div></details>
+          <details class="chapter" name="journey"><summary><span class="chapter-number">03</span><span class="chapter-title">A space to create</span><span class="chapter-tag">VS CODE</span><span class="chapter-plus" aria-hidden="true">+</span></summary><div class="chapter-content"><p>A look inside the Visual Studio Code workspace I use to organize and edit these pages.</p><a class="chapter-link" href="code-editor.html">See my editor setup <span aria-hidden="true">↗</span></a></div></details>
+          <details class="chapter" name="journey"><summary><span class="chapter-number">04</span><span class="chapter-title">From idea to a website</span><span class="chapter-tag">HTML &amp; CSS</span><span class="chapter-plus" aria-hidden="true">+</span></summary><div class="chapter-content"><p>Structure, typography, and small details: how simple HTML and CSS bring this site to life.</p><a class="chapter-link" href="website.html">Discover the website process <span aria-hidden="true">↗</span></a></div></details>
+          <details class="chapter" name="journey"><summary><span class="chapter-number">05</span><span class="chapter-title">Finding my voice</span><span class="chapter-tag">PUBLIC SPEAKING</span><span class="chapter-plus" aria-hidden="true">+</span></summary><div class="chapter-content"><p>My Toastmasters learning journey through Google Classroom. Session details are still to come.</p><a class="chapter-link" href="public-speaking.html">Follow my speaking journey <span aria-hidden="true">↗</span></a></div></details>
         </div>
+        <!-- Visitor resource: the PDF sits in the images folder beside these pages. -->
+        <article class="document-card" aria-labelledby="document-title">
+          <div class="document-mark" aria-hidden="true"><span>PDF</span><span>↧</span></div>
+          <div class="document-copy"><p class="eyebrow">TAKE THE JOURNEY WITH YOU</p><h3 id="document-title">Git &amp; GitHub, step by step<span class="accent">.</span></h3><p>My detailed guide to installing Git, connecting securely with SSH, creating a repository, and saving and sharing your first changes.</p><p class="document-meta">20 pages · PDF · 1.32 MB</p></div>
+          <div class="document-actions"><a class="button button-dark" href="images/git-github-guide.pdf" download="CYUSA-Git-and-GitHub-Guide.pdf">Download the guide <span aria-hidden="true">↓</span></a><a class="text-link" href="images/git-github-guide.pdf" target="_blank" rel="noopener">Read PDF in a new tab ↗</a><small>On a phone, you can also open the PDF and choose Save or Share.</small></div>
+        </article>
       </div>
     </section>
 
     <!-- About: portrait placeholder, biography, and skill pills. -->
     <section class="about section-space" id="about" aria-labelledby="about-title">
       <div class="container about-layout">
-        <!-- Replace this entire portrait div with: <img class="portrait" src="images/your-file.jpg" alt="Portrait of CYUSA Aime Parfait in Kigali"> -->
-        <div class="portrait" role="img" aria-label="Orange gradient portrait placeholder for CYUSA Aime Parfait"><span class="portrait-caption" aria-hidden="true">A DIFFERENT PERSPECTIVE.</span><span class="portrait-initials" aria-hidden="true">C<span>↗</span></span><span class="portrait-name" aria-hidden="true">CYUSA AIME PARFAIT<br>KIGALI, RWANDA</span></div>
+        <div class="perspective-art" aria-label="Decorative architectural composition spelling Think, Make, Refine"><span class="art-label">A DIFFERENT PERSPECTIVE</span><span class="perspective-symbol" aria-hidden="true">✳</span><p>Think.<br>Make.<br>Refine<span class="accent">.</span></p><span class="art-label">CREATIVITY MEETS STRUCTURE ↗</span></div>
         <div class="about-content">
           <p class="eyebrow">02 / ABOUT</p>
           <h2 id="about-title">A creative mind.<br>Many dimensions<span class="accent">.</span></h2>
           <p>I'm CYUSA Aime Parfait, a designer and media creator based in Kigali, Rwanda. I bring ideas to life through graphic design, illustration, brand identities, and moving images.</p>
           <p>My background in architectural studies shapes how I see space, structure, and detail. From a brand's first impression to live streaming for global conferences, I connect thoughtful design with stories that matter.</p>
+          <a class="text-link" href="about.html">More about me ↗</a>
           <ul class="skill-list" aria-label="Creative skills">
             <li>Graphic Design</li><li>Illustration</li><li>Brand Identity</li><li>Video &amp; Reels</li><li>Live Streaming</li><li>Architectural Visualization</li><li>UX Basics</li>
           </ul>
