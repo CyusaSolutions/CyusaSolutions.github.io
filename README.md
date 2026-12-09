@@ -1,8 +1,8 @@
 # Cyusa Aime Parfait – Documentation Portfolio
 
-🌍 **Live Website:** [https://cyusasolutions.vercel.app](https://cyusa-creative-portfolio-pfo5.vercel.app)
+🌍 **Live Website:** [https://cyusasolutions.vercel.app](https://cyusasolutions.vercel.app)
 
-📁 **GitHub Repository:** [CyusaSolutions/cyusa-creative-portfolio](https://github.com/CyusaSolutions/cyusa-creative-portfolio)
+📁 **GitHub Repository:** [CyusaSolutions/CyusaSolutions.github.io](https://github.com/CyusaSolutions/CyusaSolutions.github.io)
 
 Welcome to my personal documentation portfolio, developed as part of the **UNIPOD Innovation Programme**. I am a university student with an interest in technology, creative design, digital media, and innovation. This website showcases my learning journey, practical experiences, and skills developed throughout the programme. It also documents the processes I follow, challenges I encounter, and solutions I discover along the way.
 
