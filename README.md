@@ -120,7 +120,7 @@ The website is connected to GitHub and hosted through **Vercel**. Changes pushed
 ---
 
 **Author:** Cyusa Aime Parfait  
-**Programme:** UNIPOD Innovation Programme  
+**Programme:** Innovate Here, Impact Everywhere (IHIE)
 **Project:** Personal Documentation Portfolio  
 **Year:** 2026
 
