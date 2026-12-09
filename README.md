@@ -1,59 +1,63 @@
-# Personal Portfolio & Learning Documentation
+# Cyusa Aime Parfait – Documentation Portfolio
 
-Welcome to my personal portfolio and learning documentation website.
+🌍 **Live site:** [https://cyusasolutions.vercel.app](https://cyusasolutions.vercel.app)
 
-This website documents my learning journey, practical experiences, projects, and personal development throughout the programme.
+This is my personal documentation website for the UNIPOD Innovation Programme. I am a university student interested in technology, creative design, digital media, and continuous learning. Every week, I learn new tools, apply them to practical projects, and document my experiences so that others can follow the same steps, including the challenges I encounter and how I solve them.
 
-## About Me
+## Pages
 
-I am a university student interested in creative design, technology, digital media, and continuous learning. This portfolio showcases my background, skills, interests, and development as I explore new tools and improve my technical abilities.
+| **Page** | **File** |
+|---|---|
+| Home | `index.html` |
+| About me | `about.html` |
+| Week 01: Git and GitHub | `assignments/week01-git.html` |
+| Week 01: Code editor (VS Code) | `assignments/week01-editor.html` |
+| Building this website | `assignments/week02-website.html` |
+| Public speaking (Toastmasters) | `public-speaking.html` |
 
-## Learning Documentation
+## Folder structure
 
-This portfolio contains the following sections:
+```text
+cyusa-creative-portfolio/
+├── index.html
+├── about.html
+├── public-speaking.html
+├── README.md
+├── package.json
+├── src/
+├── public/
+└── assignments/
+    ├── week01-git.html
+    ├── week01-editor.html
+    └── week02-website.html
+```
 
-### 1. About Me
-My background, education, skills, interests, and learning goals.
+*Note: This is an illustrative structure. Your actual Lovable project may use React, TypeScript and additional folders.*
 
-### 2. Git and GitHub
-Documentation of my Git installation, configuration, SSH authentication, repository management, commits, and version control workflow.
+## Built with
 
-### 3. Code Editor Setup
-My code editor installation, workspace configuration, extensions, and development workflow.
+- **HTML, CSS and modern web technologies** for website development
+- **Git and GitHub** for version control
+- **Visual Studio Code** for code editing
+- **Lovable** for website design and development
+- **Vercel** for website deployment
 
-### 4. Building My Portfolio Website
-The process of designing, developing, organising, and publishing my personal portfolio website.
+## Run it locally
 
-### 5. Public Speaking – Toastmasters
-A record of my Toastmasters sessions, speaking activities, feedback, reflections, and areas for improvement.
+```bash
+git clone https://github.com/CyusaSolutions/cyusa-creative-portfolio.git
+cd cyusa-creative-portfolio
+npm install
+npm run dev
+```
 
-## Learning Objectives
+Open the local development address displayed in your terminal.
 
-- Develop practical Git and GitHub skills.
-- Understand code editors and development tools.
-- Build and maintain a personal website.
-- Improve technical documentation skills.
-- Develop public speaking and communication abilities.
-- Learn through practical experience and reflection.
+## Credits
 
-## Website and Repository
+- UNIPOD programme leaders for guidance and learning opportunities.
+- GitHub Docs for version control documentation.
+- MDN Web Docs for web development references.
+- Lovable documentation for website development guidance.
 
-**Live Portfolio:** https://cyusasolutions.vercel.app
-
-**GitHub Repository:** https://github.com/CyusaSolutions/cyusa-creative-portfolio
-
-## Technologies and Tools
-
-- Git and GitHub
-- Visual Studio Code
-- HTML and CSS
-- Lovable
-- Web development and deployment tools
-
-## Credits and References
-
-Learning resources, tutorials, tools, and references used throughout this project will be acknowledged in the relevant documentation pages.
-
----
-
-*This portfolio is an evolving record of my learning journey, practical work, and personal growth.*
+© 2026 Cyusa Aime Parfait. All rights reserved.
