@@ -2,7 +2,7 @@
 
 🌍 **Live Website (Vercel):** [https://cyusasolutions.vercel.app](https://cyusasolutions.vercel.app)
 
-🌍 **Live Website (GitHub Pages):** [https://cyusasolutions.github.io](https://cyusasolutions.github.io)🌍 **Live Website:** [https://cyusasolutions.github.io](https://cyusasolutions.github.io)
+🌍 **Live Website (GitHub Pages):** [https://cyusasolutions.github.io](https://cyusasolutions.github.io)
 
 📁 **GitHub Repository:** [CyusaSolutions/CyusaSolutions.github.io](https://github.com/CyusaSolutions/CyusaSolutions.github.io)
 
